@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aloqa | Farg'ona vodiysi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="band"></div>
+<header>
+  <nav class="nav" aria-label="Asosiy menyu">
+    <a class="logo" href="index.html">Farg'ona vodiysi</a>
+    <input type="checkbox" id="toggle" aria-label="Menyuni ochish">
+    <label class="burger" for="toggle">Menyu</label>
+    <ul>
+      <li><a href="index.html">Bosh sahifa</a></li>
+      <li><a href="places.html">Joylar</a></li>
+      <li><a href="hotels.html">Mehmonxonalar</a></li>
+      <li><a href="contact.html" class="active" aria-current="page">Aloqa</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<section class="page-head">
+  <div class="wrap">
+    <h1>Bog'lanish</h1>
+    <p>Sayohat rejangiz haqida savol bo'lsa, yozib qoldiring.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap two">
+    <form action="#" method="post">
+      <div>
+        <label for="ism">Ismingiz</label>
+        <input id="ism" name="ism" type="text" required>
+      </div>
+      <div>
+        <label for="email">Elektron pochta</label>
+        <input id="email" name="email" type="email" required>
+      </div>
+      <div>
+        <label for="yonalish">Qaysi yo'nalish qiziq?</label>
+        <select id="yonalish" name="yonalish">
+          <option>Marg'ilon</option>
+          <option>Rishton</option>
+          <option>Qo'qon</option>
+          <option>Shohimardon</option>
+        </select>
+      </div>
+      <div>
+        <label for="xabar">Xabar</label>
+        <textarea id="xabar" name="xabar" required>
+
+        </textarea>
+      </div>
+      <button class="btn" type="submit">Xabarni yuborish</button>
+    </form>
+    <div>
+      <h2>Boshqa yo'llar</h2>
+      <ul class="facts">
+        <li><strong>Manzil:</strong> Farg'ona, O'zbekiston</li>
+        <li><strong>Telegram:</strong>@Yunusali_Yunusov</li>
+        <li><strong>Telefon:</strong> +998 93 053 22 88</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Farg'ona vodiysi bo'ylab sayohat qo'llanmasi</p>
+    <p><a href="index.html">Bosh sahifa</a> &nbsp; <a href="places.html">Joylar</a> &nbsp; <a href="hotels.html">Mehmonxonalar</a> &nbsp; <a href="contact.html">Aloqa</a></p>
+  </div>
+</footer>
+</body>
+</html>
