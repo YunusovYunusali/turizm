@@ -37,25 +37,37 @@ header{background:var(--paper);
   z-index:10;
 }
 .nav{
-  max-width:1100px;
-  margin:0 auto;
+  max-width:none;
+  margin:0;
   padding:.9rem 1.25rem;
   display:flex;
   align-items:center;
-  justify-content:space-between;
-  gap:1rem;
+  justify-content:flex-start;
+  gap:1.5rem;
   flex-wrap:wrap;
 }
+
 .logo{
   font-family:var(--heading);
-  font-size:1.35rem;
+  font-size:25px;
   color:var(--ink);
   text-decoration:none
+}
+.nav-datetime{
+  display:block;
+  color:var(--cobalt);
+  font-family:"Courier New",monospace;
+  font-size:25px;
+  font-weight:600;
+  font-variant-numeric:tabular-nums;
+  line-height:1.15;
+  white-space:nowrap;
 }
 .nav ul{
   list-style:none;
   display:flex;
-  gap:.25rem
+  gap:.25rem;
+  margin-left:auto;
 }
 .nav ul a{
   display:block;
@@ -71,6 +83,79 @@ header{background:var(--paper);
 .nav ul a.active{
   background:var(--cobalt);color:#fff;
 }
+.social-menu{position:relative;}
+.social-menu-toggle{
+  padding:.45rem .9rem;
+  border:0;
+  border-radius:999px;
+  background:transparent;
+  color:var(--ink);
+  font:inherit;
+  font-weight:500;
+  cursor:pointer;
+}
+.social-menu-toggle:hover,
+.social-menu.open .social-menu-toggle{
+  background:#e3ecea;
+}
+.social-dropdown{
+  position:fixed;
+  top:0;
+  right:0;
+  width:min(320px,85vw);
+  height:100vh;
+  padding:2rem 1.25rem;
+  flex-direction:column;
+  gap:.5rem;
+  background:#fff;
+  border-left:1px solid var(--line);
+  box-shadow:-12px 0 30px rgba(18,35,61,.18);
+  z-index:20;
+  display:flex;
+}
+.social-dropdown[hidden]{display:none;}
+.social-dropdown strong{
+  margin-bottom:.75rem;
+  font-family:var(--heading);
+  font-size:1.35rem;
+}
+.social-dropdown a{
+  width:100%;
+  display:flex;
+  align-items:center;
+  gap:.75rem;
+  padding:.75rem;
+  border-radius:7px;
+  text-decoration:none;
+  color:var(--ink);
+}
+.social-dropdown svg{
+  width:22px;
+  height:22px;
+  fill:var(--ink);
+  flex:none;
+}
+.social-backdrop{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(18,35,61,.35);
+  z-index:19;
+}
+.social-backdrop.open{display:block;}
+.social-close{
+  align-self:flex-end;
+  width:38px;
+  height:38px;
+  border:1px solid var(--line);
+  border-radius:50%;
+  background:#fff;
+  color:var(--ink);
+  font-size:1.35rem;
+  line-height:1;
+  cursor:pointer;
+}
+.social-dropdown a:hover{background:#e3ecea;}
 #toggle{
   position:absolute;
   opacity:0;
